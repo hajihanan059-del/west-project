@@ -1,0 +1,22 @@
+{
+  "name": "safisha-garissa",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently -n api,web -c green,yellow \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  },
+  "version": "1.0.0",
+  "description": "Safisha is a web application for Garissa. Residents request waste pickup, pay with M-Pesa or cash, and track the job. Collectors update progress. Administrators assign work, set prices, and review revenue.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
